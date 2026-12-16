@@ -3,14 +3,14 @@
 
 package:
   name: r-infuser
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:     {{ cran_mirror }}/src/contrib/Archive/infuser/infuser_{{ version }}.tar.gz
   sha256: f055f5855bf1b5cc1fc67e335b4c9546d8e97fb90fc743fcf6a3eb87e6d70f1f
 
 build:
-  number: 1008
+  number: 1009
   noarch: generic
   rpaths:
     - lib/R/lib/
